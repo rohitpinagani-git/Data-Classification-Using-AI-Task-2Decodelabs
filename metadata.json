@@ -1,0 +1,6 @@
+{
+  "name": "IrisLab — Supervised Classification Studio",
+  "description": "An interactive supervised learning lab for exploring the Iris dataset, feature scaling, train-test splitting, K-Nearest Neighbors tuning, confusion matrices, and live flower classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
